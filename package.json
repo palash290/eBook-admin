@@ -3,8 +3,8 @@
   "version": "0.0.0",
   "scripts": {
     "ng": "ng",
-    "start": "ng serve",
-    "build": "ng build",
+    "start": "node init && ng serve",
+    "build": "node init && ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test"
   },
@@ -19,9 +19,11 @@
     "@angular/platform-browser-dynamic": "^17.3.0",
     "@angular/router": "^17.3.0",
     "chart.js": "^4.4.9",
+    "dotenv": "^8.2.0",
     "epubjs": "^0.3.93",
     "ng-zorro-antd": "^19.2.1",
     "ng2-charts": "^8.0.0",
+    "node-fetch": "^3.3.2",
     "rxjs": "~7.8.0",
     "sweetalert2": "^11.17.2",
     "tslib": "^2.3.0",
